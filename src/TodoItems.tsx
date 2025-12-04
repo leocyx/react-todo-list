@@ -108,7 +108,7 @@ export default function TodoItems(props: ListTypeBtnProps) {
           </form>
         ) : (
           <div
-            className="indent-1"
+            className="w-full indent-1"
             onDoubleClick={() => handleTodoIsEditChange(id)}
           >
             {text}
