@@ -1,0 +1,36 @@
+@import "tailwindcss";
+
+#root {
+  max-width: 1280px;
+  min-width: 50%;
+  margin: 0 auto;
+  padding: 2rem;
+  text-align: center;
+}
+
+.container {
+  @apply rounded-sm;
+  @apply border-solid;
+  @apply border;
+  @apply p-5;
+
+  .title {
+    @apply text-[20px];
+    @apply font-bold;
+  }
+
+  .todo-input {
+    @apply w-full;
+    @apply border-solid;
+    @apply border;
+    @apply p-2;
+  }
+
+  .todo-items {
+    @apply flex;
+    @apply gap-1;
+    @apply border-b;
+    @apply text-left;
+    @apply p-2;
+  }
+}
